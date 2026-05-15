@@ -1,4 +1,17 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "**.ipfs.io",
+      },
+      {
+        protocol: "https",
+        hostname: "ipfs.io",
+      },
+    ],
+  },
+};
 
 export default nextConfig;
